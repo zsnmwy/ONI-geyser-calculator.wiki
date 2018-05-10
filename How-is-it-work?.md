@@ -20,6 +20,8 @@ PIC math0
 
 `b`, `mb` means `min`, `max` `Active Percent`.
 
+![](https://latex.codecogs.com/svg.latex?%5Cfn_phv%20%5Clarge%20%5Cbegin%7Bcases%7D%20%26%20%5Ctext%7B%20%7D%20a%3DDaily%20Eruption%5Csim%20min%20%5C%5C%20%26%20%5Ctext%7B%20%7D%20ka%3DDaily%20Eruption%5Csim%20max%20%5C%5C%20%26%20%5Ctext%7B%20%7D%20b%3DActive%20Percent%5Csim%20min%20%5C%5C%20%26%20%5Ctext%7B%20%7D%20mb%3DActive%20Percent%5Csim%20max%20%5Cend%7Bcases%7D)
+
 ---
 
 For a certain `Average Yield` `n`, we can draw a line `xy=n`. 
