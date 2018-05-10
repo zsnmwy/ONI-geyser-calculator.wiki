@@ -74,6 +74,7 @@ When k<x,=[x*ln(2k/x)+x-2k]/(k-1)+1
 ![](https://latex.codecogs.com/svg.latex?%5Cfn_phv%20%5Clarge%20%5Cbegin%7Bcases%7D%20x%3C2%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bx*ln%28x%29-x&plus;1%5D%7D%7Bk-1%7D%5C%5C%202%3Cx%3Ck%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bx*ln%282%29-1%5D%7D%7Bk-1%7D%20%5C%5C%20k%3Cx%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bx*ln%28%5Cfrac%7B2k%7D%7Bx%7D%29&plus;x-2k%5D%7D%7Bk-1%7D&plus;1%20%5Cend%7Bcases%7D)
 
 In this formula, z means how many percents of same type of geyser are exceeded by this geyser.
+
 ![](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20x%3D%5Cfrac%7BAverage%20%5C%2C%20%5C%2C%20Yield%20%5C%2C%20%5C%2C%20of%5C%2C%20%5C%2C%20this%20%5C%2C%20%5C%2C%20geyser%7D%7BMin%20%5C%2C%20%5C%2C%20Yield%20%5C%2C%20%5C%2C%20of%5C%2C%20%5C%2C%20same%5C%2C%20%5C%2C%20type%5C%2C%20%5C%2C%20of%5C%2C%20%5C%2C%20geyser%7D)
 
 ![](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20k%3D%5Cfrac%7BMax%5C%2C%20%5C%2C%20Daily%20%5C%2C%20%5C%2C%20Eruption%5C%2C%20%5C%2C%20of%20%5C%2C%20%5C%2C%20same%20%5C%2C%20%5C%2C%20type%5C%2C%20%5C%2C%20of%20%5C%2C%20%5C%2C%20geyser%7D%7BMin%5C%2C%20%5C%2C%20Daily%5C%2C%20%5C%2C%20Eruption%20%5C%2C%20%5C%2C%20of%5C%2C%20%5C%2C%20same%5C%2C%20%5C%2C%20type%5C%2C%20%5C%2C%20of%5C%2C%20%5C%2C%20geyser%20%7D)
