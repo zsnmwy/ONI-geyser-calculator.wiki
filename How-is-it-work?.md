@@ -50,15 +50,15 @@ When n3<abm, [n*ln(n/ab)-n+ab]/s
 
 Currently, for every kind of geyser
 
-![](https://latex.codecogs.com/svg.latex?%5Cfn_cs%20%5Clarge%20mb%3D0.8%2Cb%3D0.4)
+![](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20mb%20%3D%200.8%20%5C%3A%20%5C%3A%20%5C%3A%20%5C%3A%20%5C%3A%20b%3D0.4)
  
-So ![](https://latex.codecogs.com/svg.latex?%5Cfn_cs%20%5Clarge%20m%3D2)
+So ![](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20m%20%3D%202)
 
-Assume ![](https://latex.codecogs.com/svg.latex?%5Cfn_cs%20%5Clarge%20x%3D%5Cfrac%7Bn%7D%7Bab%7D) 
+Assume ![](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20x%3D%5Cfrac%7Bn%7D%7Bab%7D) 
 
 Now lets bring
 
-![](https://latex.codecogs.com/svg.latex?%5Cfn_cs%20%5Clarge%20m%3D2);![](https://latex.codecogs.com/svg.latex?%5Cfn_cs%20%5Clarge%20x%3D%5Cfrac%7Bn%7D%7Bab%7D) 
+![](https://latex.codecogs.com/svg.latex?%5Cfn_cm%20%5Clarge%20m%20%3D%202%5C%2C%20%5C%2C%20%5C%2C%20%5C%2C%20%5C%2C%20%5C%2C%20x%3D%5Cfrac%7Bn%7D%7Bab%7D)
 
 into the original formula and get a simplified formula
 
