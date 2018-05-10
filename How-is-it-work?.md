@@ -47,7 +47,7 @@ When n3<abm, [n*ln(n/ab)-n+ab]/s
 ![](https://latex.codecogs.com/svg.latex?%5Cfn_phv%20%5Clarge%20%5Cbegin%7Bcases%7D%20abk%3C%20n1%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bn*ln%28%5Cfrac%7Babkm%7D%7Bn%7D%29%20&plus;%20n%20-%20abkm%20%5D%7D%7Bs%7D%20&plus;%201%20%5C%5C%20abn%3C%20n2%3C%20abk%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bn*ln%28m%29&plus;%281-m%29ab%5D%7D%7Bs%7D%20%5C%5C%20n3%3C%20abm%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bn*ln%28%5Cfrac%7Bn%7D%7Bab%7D%29-n&plus;ab%5D%7D%7Bs%7D%20%5Cend%7Bcases%7D)
 
 Currently, for every kind of geyser, mb=0.8,b=0.4. So m=2. Assume x=n/ab. Now lets bring m=2;x=n/ab into the original formula and get a simplified formula
-
+```
 z=
 
 When x<2,=[x*ln(x)-x+1]/(k-1)
@@ -55,6 +55,8 @@ When x<2,=[x*ln(x)-x+1]/(k-1)
 When 2<x<k,=[x*ln(2)-1]/(k-1)
 
 When k<x,=[x*ln(2k/x)+x-2k]/(k-1)+1
+```
+![](https://latex.codecogs.com/svg.latex?%5Cfn_phv%20%5Clarge%20%5Cbegin%7Bcases%7D%20x%3C2%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bx*ln%28x%29-x&plus;1%5D%7D%7Bk-1%7D%5C%5C%202%3Cx%3Ck%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bx*ln%282%29-1%5D%7D%7Bk-1%7D%20%5C%5C%20k%3Cx%20%26%20%5Ctext%7B%20%7D%20z%3D%5Cfrac%7B%5Bx*ln%28%5Cfrac%7B2k%7D%7Bx%7D%29&plus;x-2k%5D%7D%7Bk-1%7D&plus;1%20%5Cend%7Bcases%7D)
 
 In this formula, z means how many percents of same type of geyser are exceeded by this geyser.
 
